@@ -19,25 +19,7 @@ Steps include:
 
 ## 🛠️ Requirements
 
-This project requires **R** (≥ 4.0) and the following packages:
-
-* `caret`
-* `dplyr`
-* `ggplot2`
-* `randomForest`
-
----
-
-## 🚀 Usage
-
-Clone this repository and open the notebook:
-
-```bash
-git clone https://github.com/MihaiBudurean/LungCancerAnalysis.git
-cd LungCancerAnalysis
-```
-
-Then, open `LungCancerAnalysis.ipynb` in Jupyter with the **IRkernel** (R kernel).
+Open `LungCancerAnalysis.ipynb` in Jupyter with the **IRkernel** (R kernel).
 
 To install the required R packages:
 
@@ -45,18 +27,4 @@ To install the required R packages:
 install.packages(c("caret", "dplyr", "ggplot2", "randomForest"))
 ```
 
----
-
-## 📈 Results
-
-* Visual analysis of lung cancer risk factors
-* Classification model performance metrics
-* Key features influencing prediction
-
----
-
-## 📂 Files
-
-* `LungCancerAnalysis.ipynb` – Main notebook with analysis and results
-* `README.md` – Project documentation
 
